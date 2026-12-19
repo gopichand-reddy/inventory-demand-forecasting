@@ -1,0 +1,5 @@
+method,wape,bias
+regression,0.2255,-0.0145
+selected,0.2299,-0.0171
+moving_average,0.3039,0.0045
+seasonal_naive,0.3416,-0.0796

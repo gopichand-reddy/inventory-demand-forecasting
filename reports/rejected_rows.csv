@@ -1,0 +1,11 @@
+source_system,rejection_reason,rows_rejected
+ERP,missing quantity,75
+ERP,non-positive quantity,75
+ERP,unknown product,75
+ERP,unreadable date,75
+ERP,duplicate line,74
+Legacy,missing quantity,38
+Legacy,non-positive quantity,38
+Legacy,unreadable date,38
+Legacy,duplicate line,37
+Legacy,unknown product,37

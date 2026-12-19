@@ -1,0 +1,18 @@
+{
+  "rows_loaded": 37047,
+  "rows_rejected": 562,
+  "series": 120,
+  "methods_chosen": {
+    "regression": 103,
+    "moving_average": 14,
+    "seasonal_naive": 3
+  },
+  "holdout_wape": {
+    "regression": 0.2255,
+    "selected": 0.2299,
+    "moving_average": 0.3039,
+    "seasonal_naive": 0.3416
+  },
+  "series_to_order": 61,
+  "order_cost": 182056.62
+}
